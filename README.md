@@ -17,7 +17,6 @@
 https://raw.githubusercontent.com/Cuebitar/sunday-school-homework-skill/main/SKILL.md
 这是一份帮孩子出主日学功课的说明。这次聊天里，请都照着它做。
 如果打不开网址，请直接告诉我，不要自己猜。
-读完后，请问我：这次的经文是哪里？孩子几岁？
 ```
 
 ## ChatGPT
@@ -27,7 +26,6 @@ https://raw.githubusercontent.com/Cuebitar/sunday-school-homework-skill/main/SKI
 https://raw.githubusercontent.com/Cuebitar/sunday-school-homework-skill/main/SKILL.md
 这是一份帮孩子出主日学功课的说明。这次聊天里，请都照着它做。
 如果打不开网址，请直接告诉我，不要自己猜。
-读完后，请问我：这次的经文是哪里？孩子几岁？
 ```
 
 ## Gemini
@@ -37,7 +35,6 @@ https://raw.githubusercontent.com/Cuebitar/sunday-school-homework-skill/main/SKI
 https://raw.githubusercontent.com/Cuebitar/sunday-school-homework-skill/main/SKILL.md
 这是一份帮孩子出主日学功课的说明。这次聊天里，请都照着它做。
 如果打不开网址，请直接告诉我，不要自己猜。
-读完后，请问我：这次的经文是哪里？孩子几岁？
 ```
 
 ## 其他 AI
@@ -47,7 +44,6 @@ https://raw.githubusercontent.com/Cuebitar/sunday-school-homework-skill/main/SKI
 https://raw.githubusercontent.com/Cuebitar/sunday-school-homework-skill/main/SKILL.md
 这是一份帮孩子出主日学功课的说明。这次聊天里，请都照着它做。
 如果打不开网址，请直接告诉我，不要自己猜。
-读完后，请问我：这次的经文是哪里？孩子几岁？
 ```
 
 ## AI 说打不开网址？
